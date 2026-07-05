@@ -75,3 +75,24 @@ h2.section-title{
     background: var(--secondary-background-color);
     border: 1px solid var(--quaternary-background-color);
 }
+
+/* HEADER */
+
+header{
+    width: 100%;
+    padding: var(--medium-spacing-size) 0;
+    background: var(--secondary-background-color);
+    border-bottom: 1px solid var(--quaternary-background-color);
+    text-align: center;
+}
+
+header h1{
+    font-size: var(--big-font-size);
+    font-weight: 600;
+    letter-spacing: 5px;
+    color: var(--primary-color);
+}
+
+header h1 span{
+    color: var(--primary-font-color);
+}
