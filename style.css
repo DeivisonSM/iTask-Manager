@@ -35,3 +35,11 @@
     --tiny-font-size: 15px;
     --minuscule-font-size: 12px;
 }  
+
+/* RESETS */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
