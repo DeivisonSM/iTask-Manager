@@ -312,3 +312,30 @@ section.tarefas .lista-tarefas{
     flex-direction:column;
     gap: var(--small-spacing-size);
 }
+
+/* SECÃO TAREFAS - SEM TAREFAS */
+
+.lista-tarefas .sem-tarefas{
+    padding: var(--big-spacing-size) var(--medium-spacing-size);
+    border: 2px dashed var(--quaternary-background-color);
+    border-radius: 20px;
+    text-align: center;
+    color: var(--secondary-font-color);
+}
+
+.sem-tarefas i{
+    font-size: var(--big-font-size);
+    color: var(--primary-color);
+    margin-bottom: var(--small-spacing-size);
+    display: block;
+}
+
+.sem-tarefas h3{
+    margin-bottom: var(--tiny-spacing-size);
+    color: var(--primary-font-color);
+    font-size: var(--small-font-size);
+}
+
+.sem-tarefas p{
+    font-size: var(--tiny-font-size);
+}
