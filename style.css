@@ -449,3 +449,34 @@ section.tarefas .lista-tarefas{
 .tarefa.concluida .descricao{
     text-decoration: line-through;
 }
+
+/* RESPONSIVIDADE */
+
+@media screen and (max-width: 950px){
+    .container{
+        padding: 5%;
+    }
+    
+    section.superior{
+        grid-template-columns: 1fr;
+        gap: var(--big-spacing-size);
+    }
+}
+
+@media screen and (max-width: 470px){ 
+    header h1{
+        font-size: var(--medium-font-size);
+    }
+
+    h2.section-title{
+        font-size: var(--small-font-size);
+    }
+
+    .tarefa .tarefa-header{
+        display:flex;
+        justify-content:space-between;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: var(--small-spacing-size);
+    }
+}
