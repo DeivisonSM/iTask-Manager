@@ -191,3 +191,5 @@ class ListaDeTarefas {
         })
     }
 }
+
+new ListaDeTarefas();
