@@ -258,3 +258,57 @@ section.superior .saudacao{
     opacity: .5;
     cursor: not-allowed;
 }
+
+/* SECÃO TAREFAS */
+
+section.tarefas .tarefas-header{
+    margin-bottom: var(--big-spacing-size);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.tarefas-header > h2.section-title{
+    margin-bottom: 0;
+}
+
+.tarefas-header .acoes-header{
+    display: flex;
+    align-items: center;
+    gap: var(--tiny-spacing-size);
+}
+
+.acoes-header .contador{
+    padding: 8px 16px;
+    background:var(--secondary-background-color);
+    border-radius:30px;                                                  
+    font-size: var(--tiny-font-size);
+    color:var(--secondary-font-color);   
+}
+
+.acoes-header .limpar-tarefas{
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: var(--minuscule-spacing-size);
+    border: none;
+    border-radius: 30px;
+    background: transparent;
+    border: 1px solid var(--delete-color);
+    font-family: inherit;
+    font-size: var(--tiny-font-size);
+    color: var(--delete-color);
+    cursor: pointer;
+    transition: .25s;
+}
+
+.acoes-header .limpar-tarefas:hover{
+    background: var(--delete-color);
+    color: white;
+}
+
+section.tarefas .lista-tarefas{
+    display:flex;
+    flex-direction:column;
+    gap: var(--small-spacing-size);
+}
