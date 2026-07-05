@@ -198,3 +198,63 @@ section.superior .saudacao{
     font-size: var(--tiny-font-size);
     color:var(--secondary-font-color); 
 }
+
+/* SECÃO SUPERIOR - NOVA TAREFA */
+
+.nova-tarefa form{
+    display: flex;
+    flex-direction: column;
+}
+
+.nova-tarefa label{
+    font-size: var(--tiny-font-size);
+    margin-bottom: var(--minuscule-spacing-size);
+    font-weight: 600;
+}
+
+.nova-tarefa input,
+.nova-tarefa textarea{
+    width: 100%;
+    margin-bottom: var(--small-spacing-size);
+    padding: var(--tiny-spacing-size);
+    border: 1px solid var(--quaternary-background-color);
+    border-radius: 12px;                                                  
+    background: var(--tertiary-background-color);
+    font-family: inherit;
+    color: var(--primary-font-color);
+    outline: none;
+    transition: .25s;
+}
+
+.nova-tarefa textarea{
+    min-height: 150px;
+    resize: none;
+}
+
+.nova-tarefa input:focus,
+.nova-tarefa textarea:focus{
+    border-color: var(--primary-color);
+}
+
+.nova-tarefa button{
+    padding: 14px 28px;
+    align-self: flex-end;
+    border: none;
+    border-radius: 12px;                                                 
+    background: var(--primary-color);
+    font-size: var(--tiny-font-size);
+    font-weight: 600;
+    color: var(--primary-font-color);
+    cursor: pointer;
+    transition: .25s;
+}
+
+.nova-tarefa button:hover{
+    background: var(--primary-secundary-color);
+    transform: translateY(-2.5px);
+}
+
+.nova-tarefa button:disabled{
+    opacity: .5;
+    cursor: not-allowed;
+}
