@@ -1,3 +1,14 @@
+function formatarData(data: Date): string {
+    const dataFormatada = data.toLocaleDateString("pt-BR");
+
+    const horaFormatada = data.toLocaleTimeString("pt-BR", {
+        hour: "2-digit",
+        minute: "2-digit"
+    });
+
+    return `${dataFormatada} às ${horaFormatada}`;
+}
+
 class Tarefa {
     titulo: string;
     descricao: string;
