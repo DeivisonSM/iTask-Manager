@@ -1,0 +1,37 @@
+/* VARIAVEIS */
+
+:root{
+    /* CORES */
+    --primary-color:#00bcd4;
+    --primary-secundary-color:#02c7e0;
+
+    --sucess-color: #2ecc71;
+    --sucess-color-secondary: #227a42;
+
+    --delete-color: #e74c3c;
+
+    --primary-background-color: #111216;
+    --secondary-background-color: #191B22;
+    --tertiary-background-color: #23252D;
+    --quaternary-background-color: #2A2D36;
+
+    --primary-font-color: #F4F5F8;
+    --secondary-font-color: #A0A6B4;
+
+    /* TAMANHOS - TELA */
+    --max-width: 1200px;
+
+    /* TAMANHOS - ESPAÇAMENTO */
+    --big-spacing-size: 50px;
+    --medium-spacing-size: 30px;
+    --small-spacing-size: 20px;
+    --tiny-spacing-size: 15px;
+    --minuscule-spacing-size: 8px;
+
+    /* TAMANHOS - FONTES */
+    --big-font-size: 50px;
+    --medium-font-size: 30px;
+    --small-font-size: 20px;
+    --tiny-font-size: 15px;
+    --minuscule-font-size: 12px;
+}  
