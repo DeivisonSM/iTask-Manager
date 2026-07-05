@@ -339,3 +339,98 @@ section.tarefas .lista-tarefas{
 .sem-tarefas p{
     font-size: var(--tiny-font-size);
 }
+
+/* SECÃO TAREFAS - CARD TAREFA PENDENTE */
+
+.lista-tarefas .tarefa{
+    transition:.25s;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-spacing-size);
+}
+
+.lista-tarefas .tarefa:hover{
+    transform: translateY(-5px);    
+}
+
+.lista-tarefas .tarefa.pendente{
+    border-left:5px solid var(--primary-color);
+}
+
+.tarefa .tarefa-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.tarefa-header .titulo{
+    display: flex;
+    align-items: center;
+    gap: var(--tiny-spacing-size);
+}
+
+.titulo input{
+    width:22px;
+    height:22px;
+    accent-color:var(--sucess-color);
+    cursor:pointer;
+}
+
+.titulo h3{
+    font-size: var(--small-font-size);
+    font-weight:600;
+}
+
+.tarefa-header .selo{
+    padding: 7px 14px;
+    border-radius: 20px;                            
+    font-size: var(--tiny-font-size);
+    font-weight: 600;
+}
+
+.tarefa-header .selo-pendente{
+    background:var(--primary-color);
+    color:var(--primary-font-color);
+}
+
+.tarefa-header .selo-concluida{
+    background:var(--sucess-color);
+    color:var(--primary-font-color);
+}
+
+.tarefa .descricao{
+    max-width: 80%;
+    color:var(--secondary-font-color);
+}
+
+.tarefa .tarefa-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.tarefa-footer .data{
+    display:flex;
+    align-items:center;
+    gap: var(--minuscule-spacing-size);
+    font-size: var(--minuscule-font-size);
+    color:var(--secondary-font-color);
+}
+
+.tarefa-footer .delete{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 12px;                                                  
+    background: transparent;
+    font-size: var(--small-font-size);
+    color: var(--secondary-font-color);
+    cursor: pointer;
+    transition: all .5s;
+}
+
+.tarefa-footer .delete:hover{
+    color:var(--delete-color);
+    text-shadow: 0px 0px 20px var(--delete-color);
+}
