@@ -22,8 +22,55 @@
     </header>
 
     <main>
+        <div class="container">
+            <section class="superior">
+                <div class="saudacao card">
+                    <h2 class="section-title">Seja Bem Vindo!</h2>
 
+                    <p class="saudacao-texto">Organize seu dia e mantenha sua produtividade em alta.</p>
+                
+                    <div class="status">
+                        <div class="status-card concluded">
+                            <h3 id="tarefasConcluidas">0</h3>
+                            <span>Concluídas</span>
+                        </div><!-- status-card -->
 
+                        <div class="status-card pending">
+                            <h3 id="tarefasPendentes">0</h3>
+                            <span>Pendentes</span>
+                        </div><!-- status-card -->
+                    </div><!-- status -->
+                
+                    <div class="progresso">
+                        <div class="progresso-info">
+                            <span>Progresso</span>
+                            <span id="progressoPorcentagem">0%</span>
+                        </div><!-- progresso-info -->
+
+                        <div class="barra">
+                            <div class="barra-preenchida" id="progressoBarra"></div><!-- barra-preenchida -->
+                        </div><!-- barra -->
+
+                        <p id="progressoQuantidade"></p>
+                    </div><!-- progresso -->
+                </div><!-- saudacao card -->
+
+                <div class="nova-tarefa card">
+                    <h2 class="section-title">Adicionar Tarefa</h2>
+
+                    <form>
+                        <label>Título</label>
+                        <input type="text" placeholder="Digite o título da tarefa" id="tituloTarefa" maxlength="50">
+
+                        <label>Descrição</label>
+                        <textarea placeholder="Descrição da tarefa" maxlength="200" id="descricaoTarefa"></textarea>
+
+                        <button type="button" id="addTarefa" disabled>Adicionar</button>
+                    </form>
+                </div><!-- nova-tarefa card -->
+            </section><!-- superior -->
+
+        </div><!-- container -->
     </main>
 </body>
 </html>
