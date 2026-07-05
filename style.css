@@ -434,3 +434,18 @@ section.tarefas .lista-tarefas{
     color:var(--delete-color);
     text-shadow: 0px 0px 20px var(--delete-color);
 }
+
+/* SECÃO TAREFAS - CARD TAREFA CONCLUÍDA */
+
+.lista-tarefas .tarefa.concluida{
+    border-left:5px solid var(--sucess-color);
+}
+
+.tarefa.concluida .titulo h3{
+    color: var(--secondary-font-color);
+    text-decoration: line-through;
+}
+
+.tarefa.concluida .descricao{
+    text-decoration: line-through;
+}
