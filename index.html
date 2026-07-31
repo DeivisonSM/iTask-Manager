@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- FIM DO GOOGLE FONTS-->
+    <!-- BOOSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">    
+    <!-- FIM DO BOOSTRAP ICONS -->
+    <title>iTask Manager</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>iTask<span> Manager</span></h1>
+        </div><!-- container -->
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="superior">
+                <div class="saudacao card">
+                    <h2 class="section-title">Seja Bem Vindo!</h2>
+
+                    <p class="saudacao-texto">Organize seu dia e mantenha sua produtividade em alta.</p>
+                
+                    <div class="status">
+                        <div class="status-card concluded">
+                            <h3 id="tarefasConcluidas">0</h3>
+                            <span>Concluídas</span>
+                        </div><!-- status-card -->
+
+                        <div class="status-card pending">
+                            <h3 id="tarefasPendentes">0</h3>
+                            <span>Pendentes</span>
+                        </div><!-- status-card -->
+                    </div><!-- status -->
+                
+                    <div class="progresso">
+                        <div class="progresso-info">
+                            <span>Progresso</span>
+                            <span id="progressoPorcentagem">0%</span>
+                        </div><!-- progresso-info -->
+
+                        <div class="barra">
+                            <div class="barra-preenchida" id="progressoBarra"></div><!-- barra-preenchida -->
+                        </div><!-- barra -->
+
+                        <p id="progressoQuantidade"></p>
+                    </div><!-- progresso -->
+                </div><!-- saudacao card -->
+
+                <div class="nova-tarefa card">
+                    <h2 class="section-title">Adicionar Tarefa</h2>
+
+                    <form>
+                        <label>Título</label>
+                        <input type="text" placeholder="Digite o título da tarefa" id="tituloTarefa" maxlength="50">
+
+                        <label>Descrição</label>
+                        <textarea placeholder="Descrição da tarefa" maxlength="200" id="descricaoTarefa"></textarea>
+
+                        <button type="button" id="addTarefa" disabled>Adicionar</button>
+                    </form>
+                </div><!-- nova-tarefa card -->
+            </section><!-- superior -->
+
+            <section class="tarefas">
+                <div class="tarefas-header">
+                    <h2 class="section-title">Minhas Tarefas</h2>
+            
+                    <div class="acoes-header">
+                        <span class="contador" id="qtdTarefas">0 tarefas</span>
+
+                        <button id="limparTarefas" class="limpar-tarefas"><i class="bi bi-trash3"></i>Limpar</button>
+                    </div><!-- acoes-header -->
+                </div><!-- tarefas-header -->
+
+                <div class="lista-tarefas" id="listaTarefas">
+
+                </div><!-- lista-tarefas -->
+            </section><!-- tarefas -->
+        </div><!-- container -->
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

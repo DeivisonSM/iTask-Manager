@@ -1,0 +1,482 @@
+/* VARIAVEIS */
+
+:root{
+    /* CORES */
+    --primary-color:#00bcd4;
+    --primary-secundary-color:#02c7e0;
+
+    --sucess-color: #2ecc71;
+    --sucess-color-secondary: #227a42;
+
+    --delete-color: #e74c3c;
+
+    --primary-background-color: #111216;
+    --secondary-background-color: #191B22;
+    --tertiary-background-color: #23252D;
+    --quaternary-background-color: #2A2D36;
+
+    --primary-font-color: #F4F5F8;
+    --secondary-font-color: #A0A6B4;
+
+    /* TAMANHOS - TELA */
+    --max-width: 1200px;
+
+    /* TAMANHOS - ESPAÇAMENTO */
+    --big-spacing-size: 50px;
+    --medium-spacing-size: 30px;
+    --small-spacing-size: 20px;
+    --tiny-spacing-size: 15px;
+    --minuscule-spacing-size: 8px;
+
+    /* TAMANHOS - FONTES */
+    --big-font-size: 50px;
+    --medium-font-size: 30px;
+    --small-font-size: 20px;
+    --tiny-font-size: 15px;
+    --minuscule-font-size: 12px;
+}  
+
+/* RESETS */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GERAIS */
+
+body{
+    background-color: var(--primary-background-color);
+    color: var(--primary-font-color);
+    font-family: "Quicksand", sans-serif;
+}
+
+.container{
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 2%;
+}
+
+section{
+    margin-top: var(--big-spacing-size);
+}
+
+h2.section-title{
+    margin-bottom: var(--medium-spacing-size);
+    font-size: var(--medium-font-size);
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+
+.card{
+    padding: var(--medium-spacing-size);
+    border-radius: 20px;                                            
+    background: var(--secondary-background-color);
+    border: 1px solid var(--quaternary-background-color);
+}
+
+/* HEADER */
+
+header{
+    width: 100%;
+    padding: var(--medium-spacing-size) 0;
+    background: var(--secondary-background-color);
+    border-bottom: 1px solid var(--quaternary-background-color);
+    text-align: center;
+}
+
+header h1{
+    font-size: var(--big-font-size);
+    font-weight: 600;
+    letter-spacing: 5px;
+    color: var(--primary-color);
+}
+
+header h1 span{
+    color: var(--primary-font-color);
+}
+
+/* SECÃO SUPERIOR */
+
+section.superior{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--medium-spacing-size);
+    align-items: stretch;
+}
+
+/* SECÃO SUPERIOR - SAUDACAO */
+
+section.superior .saudacao{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+} 
+
+.saudacao .saudacao-texto{
+    font-size: var(--tiny-font-size);
+    margin-bottom: var(--medium-spacing-size);
+    color: var(--secondary-font-color);
+}
+
+.saudacao .status{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--tiny-spacing-size);
+}
+
+.status .status-card{
+    min-width: 90px;
+    padding: var(--small-spacing-size);
+    flex: 1;
+    background: var(--tertiary-background-color);
+    border: 1px solid var(--quaternary-background-color);
+    border-radius: 15px;                                           
+    text-align: center;
+}
+
+.status-card h3{
+    margin-bottom: 5px;                                           
+    font-size: var(--medium-font-size);
+}
+
+.status-card.concluded h3{
+    color: var(--sucess-color);
+}
+
+.status-card.pending h3{
+    color: var(--primary-color);
+}
+
+.status-card span{
+    font-size: var(--tiny-font-size);
+    color: var(--secondary-font-color);
+}
+
+.saudacao .progresso{
+   margin-top: var(--medium-spacing-size)
+}
+
+.progresso .progresso-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-weight:600;
+}
+
+.progresso-info span:first-child{
+    color:var(--primary-font-color);
+}
+
+.progresso-info span:last-child{
+    color:var(--sucess-color);
+}
+
+.progresso .barra{
+    width:100%;
+    height:10px;
+    margin: var(--tiny-spacing-size) 0;
+    background:var(--tertiary-background-color);
+    border-radius:20px;                                             
+    overflow:hidden;
+}
+
+.barra .barra-preenchida{
+    width:0%;
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        var(--sucess-color-secondary),
+        var(--sucess-color)
+    );
+    border-radius:20px;                                               
+    transition:.5s;
+}
+
+.progresso p{
+    font-size: var(--tiny-font-size);
+    color:var(--secondary-font-color); 
+}
+
+/* SECÃO SUPERIOR - NOVA TAREFA */
+
+.nova-tarefa form{
+    display: flex;
+    flex-direction: column;
+}
+
+.nova-tarefa label{
+    font-size: var(--tiny-font-size);
+    margin-bottom: var(--minuscule-spacing-size);
+    font-weight: 600;
+}
+
+.nova-tarefa input,
+.nova-tarefa textarea{
+    width: 100%;
+    margin-bottom: var(--small-spacing-size);
+    padding: var(--tiny-spacing-size);
+    border: 1px solid var(--quaternary-background-color);
+    border-radius: 12px;                                                  
+    background: var(--tertiary-background-color);
+    font-family: inherit;
+    color: var(--primary-font-color);
+    outline: none;
+    transition: .25s;
+}
+
+.nova-tarefa textarea{
+    min-height: 150px;
+    resize: none;
+}
+
+.nova-tarefa input:focus,
+.nova-tarefa textarea:focus{
+    border-color: var(--primary-color);
+}
+
+.nova-tarefa button{
+    padding: 14px 28px;
+    align-self: flex-end;
+    border: none;
+    border-radius: 12px;                                                 
+    background: var(--primary-color);
+    font-size: var(--tiny-font-size);
+    font-weight: 600;
+    color: var(--primary-font-color);
+    cursor: pointer;
+    transition: .25s;
+}
+
+.nova-tarefa button:hover{
+    background: var(--primary-secundary-color);
+    transform: translateY(-2.5px);
+}
+
+.nova-tarefa button:disabled{
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+/* SECÃO TAREFAS */
+
+section.tarefas .tarefas-header{
+    margin-bottom: var(--big-spacing-size);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.tarefas-header > h2.section-title{
+    margin-bottom: 0;
+}
+
+.tarefas-header .acoes-header{
+    display: flex;
+    align-items: center;
+    gap: var(--tiny-spacing-size);
+}
+
+.acoes-header .contador{
+    padding: 8px 16px;
+    background:var(--secondary-background-color);
+    border-radius:30px;                                                  
+    font-size: var(--tiny-font-size);
+    color:var(--secondary-font-color);   
+}
+
+.acoes-header .limpar-tarefas{
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: var(--minuscule-spacing-size);
+    border: none;
+    border-radius: 30px;
+    background: transparent;
+    border: 1px solid var(--delete-color);
+    font-family: inherit;
+    font-size: var(--tiny-font-size);
+    color: var(--delete-color);
+    cursor: pointer;
+    transition: .25s;
+}
+
+.acoes-header .limpar-tarefas:hover{
+    background: var(--delete-color);
+    color: white;
+}
+
+section.tarefas .lista-tarefas{
+    display:flex;
+    flex-direction:column;
+    gap: var(--small-spacing-size);
+}
+
+/* SECÃO TAREFAS - SEM TAREFAS */
+
+.lista-tarefas .sem-tarefas{
+    padding: var(--big-spacing-size) var(--medium-spacing-size);
+    border: 2px dashed var(--quaternary-background-color);
+    border-radius: 20px;
+    text-align: center;
+    color: var(--secondary-font-color);
+}
+
+.sem-tarefas i{
+    font-size: var(--big-font-size);
+    color: var(--primary-color);
+    margin-bottom: var(--small-spacing-size);
+    display: block;
+}
+
+.sem-tarefas h3{
+    margin-bottom: var(--tiny-spacing-size);
+    color: var(--primary-font-color);
+    font-size: var(--small-font-size);
+}
+
+.sem-tarefas p{
+    font-size: var(--tiny-font-size);
+}
+
+/* SECÃO TAREFAS - CARD TAREFA PENDENTE */
+
+.lista-tarefas .tarefa{
+    transition:.25s;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-spacing-size);
+}
+
+.lista-tarefas .tarefa:hover{
+    transform: translateY(-5px);    
+}
+
+.lista-tarefas .tarefa.pendente{
+    border-left:5px solid var(--primary-color);
+}
+
+.tarefa .tarefa-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.tarefa-header .titulo{
+    display: flex;
+    align-items: center;
+    gap: var(--tiny-spacing-size);
+}
+
+.titulo input{
+    width:22px;
+    height:22px;
+    accent-color:var(--sucess-color);
+    cursor:pointer;
+}
+
+.titulo h3{
+    font-size: var(--small-font-size);
+    font-weight:600;
+}
+
+.tarefa-header .selo{
+    padding: 7px 14px;
+    border-radius: 20px;                            
+    font-size: var(--tiny-font-size);
+    font-weight: 600;
+}
+
+.tarefa-header .selo-pendente{
+    background:var(--primary-color);
+    color:var(--primary-font-color);
+}
+
+.tarefa-header .selo-concluida{
+    background:var(--sucess-color);
+    color:var(--primary-font-color);
+}
+
+.tarefa .descricao{
+    max-width: 80%;
+    color:var(--secondary-font-color);
+}
+
+.tarefa .tarefa-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.tarefa-footer .data{
+    display:flex;
+    align-items:center;
+    gap: var(--minuscule-spacing-size);
+    font-size: var(--minuscule-font-size);
+    color:var(--secondary-font-color);
+}
+
+.tarefa-footer .delete{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 12px;                                                  
+    background: transparent;
+    font-size: var(--small-font-size);
+    color: var(--secondary-font-color);
+    cursor: pointer;
+    transition: all .5s;
+}
+
+.tarefa-footer .delete:hover{
+    color:var(--delete-color);
+    text-shadow: 0px 0px 20px var(--delete-color);
+}
+
+/* SECÃO TAREFAS - CARD TAREFA CONCLUÍDA */
+
+.lista-tarefas .tarefa.concluida{
+    border-left:5px solid var(--sucess-color);
+}
+
+.tarefa.concluida .titulo h3{
+    color: var(--secondary-font-color);
+    text-decoration: line-through;
+}
+
+.tarefa.concluida .descricao{
+    text-decoration: line-through;
+}
+
+/* RESPONSIVIDADE */
+
+@media screen and (max-width: 950px){
+    .container{
+        padding: 5%;
+    }
+    
+    section.superior{
+        grid-template-columns: 1fr;
+        gap: var(--big-spacing-size);
+    }
+}
+
+@media screen and (max-width: 470px){ 
+    header h1{
+        font-size: var(--medium-font-size);
+    }
+
+    h2.section-title{
+        font-size: var(--small-font-size);
+    }
+
+    .tarefa .tarefa-header{
+        display:flex;
+        justify-content:space-between;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: var(--small-spacing-size);
+    }
+}
