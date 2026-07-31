@@ -60,7 +60,7 @@ class ListaDeTarefas {
     }
 
     inicializarEventos() {
-        this.botaoAdicionar.addEventListener("click", ()=>{
+        this.botaoAdicionar.addEventListener("click", () => {
             this.adicionarTarefa();
         })
 
@@ -72,12 +72,12 @@ class ListaDeTarefas {
             this.limparTarefas();
         });
     }
- 
+
     adicionarTarefa() {
         const tituloDigitado = this.inputTitulo.value.trim();
         const descricaoDigitada = this.inputDescricao.value.trim();
 
-        if(tituloDigitado === "") return;
+        if (tituloDigitado === "") return;
 
         const novaTarefa = new Tarefa(tituloDigitado, descricaoDigitada);
         this.tarefas.unshift(novaTarefa);
@@ -102,11 +102,11 @@ class ListaDeTarefas {
     limparTarefas() {
         if (this.tarefas.length === 0) return;
 
-        if(confirm("Deseja realmente excluir todas as tarefas?")){
+        if (confirm("Deseja realmente excluir todas as tarefas?")) {
             this.tarefas = [];
             this.renderizar();
-        }   
-    }   
+        }
+    }
 
     renderizar() {
         this.renderizarInfosTela();
@@ -119,7 +119,7 @@ class ListaDeTarefas {
         const totalPendentes = this.tarefas.filter(tarefa => !tarefa.concluida).length;
 
         const porcentagemConcluidas = totalTarefas === 0 ? 0 : ((100 * totalConcluidas) / totalTarefas);
-        
+
         this.infoTarefasConcluidas.innerText = String(totalConcluidas);
         this.infoTarefasPendentes.innerText = String(totalPendentes);
         this.infoProgressoPorcentagem.innerText = `${porcentagemConcluidas.toFixed(0)}%`;
@@ -147,7 +147,7 @@ class ListaDeTarefas {
             return;
         }
 
-        this.tarefas.forEach((tarefa, indice)=>{
+        this.tarefas.forEach((tarefa, indice) => {
             const article = document.createElement('article');
 
             article.className = `tarefa card ${tarefa.concluida ? "concluida" : "pendente"}`;
@@ -175,17 +175,23 @@ class ListaDeTarefas {
                 </div>
             `;
 
-            const checkbox = article.querySelector('input[type="checkbox"]') as HTMLInputElement;
-            checkbox.addEventListener("change", () => {
-                this.concluirTarefa(indice);
-            });
+            const checkbox = article.querySelector('input[type="checkbox"]');
 
-            const botaoExcluir = article.querySelector(".delete") as HTMLButtonElement;
-            botaoExcluir.addEventListener("click", () => {
-                if(confirm(`Excluir "${tarefa.titulo}"?`)){
-                    this.excluirTarefa(indice);
-                }
-            });
+            if (checkbox instanceof HTMLInputElement) {
+                checkbox.addEventListener("change", () => {
+                    this.concluirTarefa(indice);
+                });
+            }
+
+            const botaoExcluir = article.querySelector(".delete");
+
+            if (botaoExcluir instanceof HTMLButtonElement) {
+                botaoExcluir.addEventListener("click", () => {
+                    if (confirm(`Excluir "${tarefa.titulo}"?`)) {
+                        this.excluirTarefa(indice);
+                    }
+                });
+            }
 
             this.divLista.appendChild(article);
         })
